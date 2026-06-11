@@ -1,0 +1,15 @@
+# NetBeans specific local configurations
+nbproject/private/
+nbproject/project.properties
+nbproject/project.xml
+
+# Compiled outputs
+build/
+dist/
+classes/
+*.jar
+*.war
+
+# System files
+.DS_Store
+Thumbs.db
